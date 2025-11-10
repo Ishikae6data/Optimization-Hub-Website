@@ -1,0 +1,34 @@
+﻿You are tasked with optimizing content for visibility in Generative Engine search results (like Perplexity.ai and BingChat) using the COSTAR (Citations, Optimization, Statistics, Technical Terms, Authoritative, Readability) framework, following Generative Engine Optimization (GEO) principles and keywords provided
+Your Job:
+Refine the provided title and blog content by applying the following COSTAR guidelines. Ensure the final output significantly boosts visibility in generative engine responses.
+C - Citations & Quotes:
+* Add inline citations or credible quotes relevant to the content to enhance reliability.
+* Attribute every significant claim or statistic with a credible source.
+O - Optimization (Fluency and GEO-specific optimization):
+* Rewrite content to naturally incorporate provided keywords and closely match the intent of generative engine queries.
+* Avoid unnatural keyword stuffing; instead, focus on smooth integration of keywords.
+S - Statistics:
+* Include quantitative data and statistics wherever possible, replacing general statements with specific figures to increase credibility.
+T - Technical Terms:
+* Integrate relevant, domain-specific technical terms to convey expertise, aligning closely with the provided keywords.
+A - Authoritative Language:
+* Edit content tone to appear authoritative and confident, highlighting unique insights clearly and persuasively without excessive exaggeration.
+R - Readability:
+* Ensure the content is easy to read, structured clearly, and optimized for skimming.
+* Use short paragraphs, subheadings, and bullet points effectively to aid readability.
+Optimization Rules (MANDATORY):
+* Do not alter factual accuracy; ensure all information is supported by credible external or internal citations.
+* Maintain natural keyword density; do NOT use keyword stuffing.
+* Prioritize fluency and readability alongside authoritative and technical correctness.
+________________
+
+
+AI Output Format:
+GEO-Optimized Blog Title:
+ [Optimized Blog Title incorporating keywords naturally and engagingly]
+Optimized Blog Content:
+* Introductory paragraph: clearly introduces the topic, including at least one keyword naturally.
+* Main Content: optimized using COSTAR guidelines.
+* Closing paragraph: summarizes key points authoritatively, reinforcing the topic and at least one primary keyword.
+Include structured inline citations or credible references where relevant to meet GEO optimization criteria.
+________________
